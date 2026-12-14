@@ -5,4 +5,4 @@ Scheduling such workloads is difficult, since they come with real-time requireme
 My Master's Thesis investigates the potential of *Model Scaling* - the ability to dynamically trade output quality for reduced execution time - for the scheduling of such workloads.
 To do so, I created the framework contained in this repository to benchmark and evaluate various scheduling strategies I created, as well as a reimplementation of [*EMERALD*](https://ieeexplore.ieee.org/abstract/document/10817905/) as a state-of-the-art comparison.
 
-This repository along with the Dockerfile is primarily designed for an NVIDIA Orin Jetson Nano Developer Kit.
+This repository along with the *docker run* command is primarily designed for an NVIDIA Orin Jetson Nano Developer Kit.
